@@ -6,3 +6,4 @@
  Nimbus 6
  Nimbus 7
  Nimbus 8
+ Nimbus 9
