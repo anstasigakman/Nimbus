@@ -3,3 +3,4 @@
  Nimbus 3
  Nimbus 4
  Nimbus 5
+ Nimbus 6
